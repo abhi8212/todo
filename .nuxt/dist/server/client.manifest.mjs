@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/abhis/Downloads/nuxt3-todo/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
